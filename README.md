@@ -15,7 +15,7 @@ This repository contains Artificial Intelligence Lab programs, source codes, and
 
 ## Repository Contents
 
-- **Observation:** Lab observation documents
+
 - **Lab Programs:** Source code for AI lab experiments
 - **Screenshots:** Program execution screenshots
 
